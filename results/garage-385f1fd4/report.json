@@ -1,0 +1,158 @@
+{
+  "sessions": {
+    "out": {
+      "steps": 144,
+      "hardware_steps": 138,
+      "distance_m": 106.673361474,
+      "end_height_m": -4.524328761672734,
+      "id": "385f1fd4-91ec-4e8c-9c23-1959bf18a17a",
+      "input_sha256": "ad5c9fbee6024362af2a67d2db3c7533ffbc1a5fe02e3d66d9a901d452f2bdf4",
+      "duration_s": 99.617441316,
+      "step_length_m": 0.741,
+      "gps_stream_present": false,
+      "marks": [
+        {
+          "label": "session_start",
+          "seconds": 0.0,
+          "steps": 0
+        },
+        {
+          "label": "walking",
+          "seconds": 12.929136818,
+          "steps": 0
+        },
+        {
+          "label": "stationary",
+          "seconds": 93.677284287,
+          "steps": 144
+        },
+        {
+          "label": "session_stop",
+          "seconds": 99.617441316,
+          "steps": 144
+        }
+      ]
+    },
+    "return": {
+      "steps": 142,
+      "hardware_steps": 135,
+      "distance_m": 103.044178608,
+      "end_height_m": 4.7462671257445095,
+      "id": "0bcad911-32ef-46c2-ab78-63ad314672df",
+      "input_sha256": "f5e334b258b7c7ca910859a39899ce7b5ffab682cf24ca65a3b0084e6d51a2f0",
+      "duration_s": 96.69535137,
+      "step_length_m": 0.741,
+      "gps_stream_present": false,
+      "marks": [
+        {
+          "label": "session_start",
+          "seconds": 0.0,
+          "steps": 0
+        },
+        {
+          "label": "walking",
+          "seconds": 11.178713798,
+          "steps": 0
+        },
+        {
+          "label": "stationary",
+          "seconds": 89.446341581,
+          "steps": 142
+        },
+        {
+          "label": "session_stop",
+          "seconds": 96.69535137,
+          "steps": 142
+        }
+      ]
+    }
+  },
+  "linked": true,
+  "restart_gap_s": 7.897193122,
+  "horizontal_return_endpoint_residual_m": 6.020498419164424,
+  "pressure_height_closure_residual_m": 0.22193836407177514,
+  "reference": {
+    "has_height": true,
+    "length_m": 115.75536494
+  },
+  "tick_count": 387,
+  "final_navigation_tick": {
+    "t": 96.5,
+    "steps": 142,
+    "skipped": 0,
+    "progress_m": 81.297087381,
+    "remaining_m": 34.45827756,
+    "cross_track_m": 25.331302655,
+    "near_car": false,
+    "status": "Route disagreement \u2014 check position and saved route; no automatic correction."
+  },
+  "near_car_ticks": 0,
+  "navigation_status_counts": {
+    "Guidance paused: heading/steps/height incomplete or stale.": 13,
+    "Continue along the saved route.": 61,
+    "Turn left toward the saved route.": 201,
+    "Turn around to follow the saved route.": 10,
+    "Turn right toward the saved route.": 6,
+    "Route disagreement \u2014 check position and saved route; no automatic correction.": 96
+  },
+  "first_disagreement": {
+    "t": 72.75,
+    "steps": 114,
+    "skipped": 0,
+    "progress_m": 81.297087381,
+    "remaining_m": 34.45827756,
+    "cross_track_m": 4.689457074,
+    "near_car": false,
+    "status": "Route disagreement \u2014 check position and saved route; no automatic correction."
+  },
+  "distance_matched_windows": [
+    {
+      "start_m": 0.0,
+      "end_m": 15.0,
+      "reference_chord_m": 10.977984494033503,
+      "return_chord_m": 12.137218100477856,
+      "return_minus_reference_clockwise_deg": 15.868752584451366,
+      "difference_at_end_m": 3.3910749051959246
+    },
+    {
+      "start_m": 15.0,
+      "end_m": 30.0,
+      "reference_chord_m": 14.992685169748082,
+      "return_chord_m": 14.987414636278276,
+      "return_minus_reference_clockwise_deg": 1.7475364663666566,
+      "difference_at_end_m": 3.663030108704261
+    },
+    {
+      "start_m": 30.0,
+      "end_m": 45.0,
+      "reference_chord_m": 14.653607055912326,
+      "return_chord_m": 14.593396532843055,
+      "return_minus_reference_clockwise_deg": -1.7291014260983122,
+      "difference_at_end_m": 3.338461751634815
+    },
+    {
+      "start_m": 45.0,
+      "end_m": 60.0,
+      "reference_chord_m": 14.671430394634628,
+      "return_chord_m": 14.012698948137693,
+      "return_minus_reference_clockwise_deg": -6.616736425444763,
+      "difference_at_end_m": 1.5578951288283835
+    },
+    {
+      "start_m": 60.0,
+      "end_m": 75.0,
+      "reference_chord_m": 14.989405000485917,
+      "return_chord_m": 14.987308936105048,
+      "return_minus_reference_clockwise_deg": -0.6063532579225608,
+      "difference_at_end_m": 1.4001620842687919
+    },
+    {
+      "start_m": 75.0,
+      "end_m": 90.0,
+      "reference_chord_m": 11.5406958513448,
+      "return_chord_m": 13.757048829929245,
+      "return_minus_reference_clockwise_deg": -28.88455216900067,
+      "difference_at_end_m": 6.060303925992542
+    }
+  ]
+}

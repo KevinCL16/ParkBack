@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "synthetic": false,
+  "session_id": "67bd8d26-3e79-488f-8c55-624097dce799",
+  "step_source": "step_detector",
+  "step_count": 280,
+  "step_length_m": 0.7,
+  "length_mode": "fixed",
+  "length_diagnostics": {},
+  "step_coefficient": null,
+  "distance_m": 196.0,
+  "endpoint_east_m": 94.34279617449754,
+  "endpoint_north_m": -127.14367939620557,
+  "max_heading_gap_s": 0.5,
+  "accel_prominence_m_s2": 0.8,
+  "sensor_event_counts": {
+    "accelerometer": 20010,
+    "gyroscope": 19996,
+    "rotation_vector": 16767,
+    "magnetometer": 8391,
+    "pressure": 1061,
+    "step_detector": 280,
+    "annotation": 2
+  },
+  "coordinate_frame": "east_north_up_magnetic",
+  "warnings": [
+    "Phone alignment assumed; magnetic distortion and sensor fusion error are not corrected."
+  ],
+  "input": "parkback-67bd8d26-3e79-488f-8c55-624097dce799.zip",
+  "return_reference_session_id": "6fa2af4b-16cd-4ee3-a4b6-0d6656e624d9"
+}

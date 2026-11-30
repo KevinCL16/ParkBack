@@ -1,0 +1,10 @@
+{
+  "outbound": "385f1fd4-91ec-4e8c-9c23-1959bf18a17a",
+  "returned": "0bcad911-32ef-46c2-ab78-63ad314672df",
+  "recording_version": "0.6.5",
+  "synthetic": false,
+  "garage_presets": true,
+  "gps_stream_present": false,
+  "arrival_mark_s": 89.446341581,
+  "status": "ui_trace_absent"
+}

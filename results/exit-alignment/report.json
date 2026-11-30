@@ -1,0 +1,66 @@
+{
+  "conditions": {
+    "anchor_m": 5.0,
+    "score_after_m": 10.0,
+    "min_straightness": 0.93,
+    "min_offset_deg": 5.0,
+    "max_offset_deg": 35.0,
+    "max_restart_gap_s": 15.0
+  },
+  "pairs": [
+    {
+      "outbound": "fab6dbb0-ca99-4221-a0a0-2400cbd604d4",
+      "return_recording": "8d9d551c-5746-45d0-8e95-ba4d0018ecd9",
+      "outbound_gps_fixes": 164,
+      "return_gps_fixes": 171,
+      "restart_gap_s": 29.090114467999996,
+      "gate": "restart_gap",
+      "straightness": 0.9815726431828207,
+      "candidate_clockwise_deg": 13.249728932339185,
+      "applied_clockwise_deg": -0.0,
+      "scored_distance_samples": 159,
+      "raw_endpoint_m": 89.9203771092953,
+      "aligned_endpoint_m": 89.9203771092953,
+      "raw_route_agreement_rmse_m": 43.84777047522271,
+      "aligned_route_agreement_rmse_m": 43.84777047522271
+    },
+    {
+      "outbound": "385f1fd4-91ec-4e8c-9c23-1959bf18a17a",
+      "return_recording": "0bcad911-32ef-46c2-ab78-63ad314672df",
+      "outbound_gps_fixes": 0,
+      "return_gps_fixes": 0,
+      "restart_gap_s": 7.8971931220000045,
+      "gate": "applied_in_replay",
+      "straightness": 0.9416688463040007,
+      "candidate_clockwise_deg": -14.175593182770582,
+      "applied_clockwise_deg": -14.175593182770582,
+      "scored_distance_samples": 94,
+      "raw_endpoint_m": 6.020498419616805,
+      "aligned_endpoint_m": 13.173772536923371,
+      "raw_route_agreement_rmse_m": 4.094302927484166,
+      "aligned_route_agreement_rmse_m": 11.44341094559583
+    },
+    {
+      "outbound": "77e0f62b-74e9-4aeb-b472-928c9ecb16f6",
+      "return_recording": "f0d6213c-d83a-4e78-9c37-a0f179108a4b",
+      "outbound_gps_fixes": 0,
+      "return_gps_fixes": 0,
+      "restart_gap_s": 11.085095205000002,
+      "gate": "unstable_exit_window",
+      "straightness": 0.9254557525646779,
+      "candidate_clockwise_deg": null,
+      "applied_clockwise_deg": -0.0,
+      "scored_distance_samples": 69,
+      "raw_endpoint_m": 10.704425344932266,
+      "aligned_endpoint_m": 10.704425344932266,
+      "raw_route_agreement_rmse_m": 10.149812746081563,
+      "aligned_route_agreement_rmse_m": 10.149812746081563
+    }
+  ],
+  "unavailable_links": [
+    {
+      "outbound": "6fa2af4b-16cd-4ee3-a4b6-0d6656e624d9",
+      "return_recording": "67bd8d26-3e79-488f-8c55-624097dce799"
+    }
+  ]
+}

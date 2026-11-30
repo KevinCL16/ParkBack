@@ -1,0 +1,13 @@
+JUnit version 4.13.2
+....GPS_STEP 44e0a48d-30bd-4a4c-a219-a86df6709151 218/218 fixes; 234/302 steps; 173.324 m; 6 segments; 0.7407 m/step
+GPS_SPAN 16.27–37.27 s, 29.136 m, 39 steps, 0.7471 m/step
+GPS_SPAN 37.27–58.27 s, 29.043 m, 40 steps, 0.7261 m/step
+GPS_SPAN 58.27–78.27 s, 27.958 m, 38 steps, 0.7357 m/step
+GPS_SPAN 118.27–138.27 s, 30.350 m, 39 steps, 0.7782 m/step
+GPS_SPAN 138.27–159.27 s, 29.600 m, 40 steps, 0.7400 m/step
+GPS_SPAN 159.27–179.27 s, 27.237 m, 38 steps, 0.7168 m/step
+
+Time: 0.265
+
+OK (4 tests)
+

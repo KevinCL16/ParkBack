@@ -1,0 +1,46 @@
+{
+  "replay_rows_match": true,
+  "before": {
+    "ticks": 387,
+    "near_car_ticks": 0,
+    "recoveries": 0,
+    "first_recovery": null,
+    "maximum_displayed_progress_m": 81.297087381,
+    "final": {
+      "time_s": 96.5,
+      "steps": 142,
+      "skipped": 0,
+      "progress_m": 81.297087381,
+      "remaining_m": 34.45827756,
+      "lateral_m": 25.331302655,
+      "arrived": false,
+      "status": "Route disagreement — check position and saved route; no automatic correction."
+    }
+  },
+  "after": {
+    "ticks": 387,
+    "near_car_ticks": 0,
+    "recoveries": 8,
+    "first_recovery": {
+      "time_s": 74.75,
+      "steps": 118,
+      "skipped": 0,
+      "progress_m": 88.854587381,
+      "remaining_m": 26.90077756,
+      "lateral_m": 6.390129608,
+      "arrived": false,
+      "status": "路线进度已重新匹配，请核对前方路线。"
+    },
+    "maximum_displayed_progress_m": 113.096965999,
+    "final": {
+      "time_s": 96.5,
+      "steps": 142,
+      "skipped": 0,
+      "progress_m": 113.096965999,
+      "remaining_m": 2.658398941,
+      "lateral_m": 6.00576453,
+      "arrived": false,
+      "status": "路线仍有偏差，剩余距离为估计。"
+    }
+  }
+}

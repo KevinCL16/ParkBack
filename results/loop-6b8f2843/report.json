@@ -1,0 +1,58 @@
+{
+  "input_sha256": "189a2efe3cbca4cc7ca92d1db30495b67a29d4280721a93f36cd06ba4909b4a6",
+  "session_id": "6b8f2843-b4cf-4503-a258-39f34fbdcf9c",
+  "app_version": "0.6.2",
+  "duration_s": 157.312729159,
+  "gps_fixes_total": 156,
+  "gps_fixes_used": 156,
+  "gps_fixes_scored_first_origin": 155,
+  "gps_median_reported_horizontal_accuracy_m": 3.7900925,
+  "gps_first_to_last_m": 5.5674755828805225,
+  "gps_largest_fix_jump_before_movement_m": 10.5169091367791,
+  "gps_largest_fix_jump_to_s": 4.539480519,
+  "gps_settled_origin_to_last_m": 4.404690852373442,
+  "gps_fixes_in_settled_origin": 6,
+  "gps_fixes_scored_settled_origin": 147,
+  "arms": {
+    "original": {
+      "steps": 269,
+      "distance_m": 164.1210460532414,
+      "live_distance_m": 164.1210460532414,
+      "first_step_s": 16.535991939,
+      "imu_loop_gap_m": 13.726282079062775,
+      "gps_rmse_first_fix_m": 15.826357811458239,
+      "gps_last_fix_error_m": 12.718027880360664,
+      "gps_rmse_settled_origin_m": 20.478274356064006
+    },
+    "startup": {
+      "steps": 282,
+      "distance_m": 172.0928963774847,
+      "live_distance_m": 172.0928963774847,
+      "first_step_s": 9.542014908,
+      "imu_loop_gap_m": 6.514439171726158,
+      "gps_rmse_first_fix_m": 10.287000585391427,
+      "gps_last_fix_error_m": 8.41479068231792,
+      "gps_rmse_settled_origin_m": 13.008835723977612
+    },
+    "fixed": {
+      "steps": 269,
+      "distance_m": 183.8884000000008,
+      "live_distance_m": 183.8884000000008,
+      "first_step_s": 16.535991939,
+      "imu_loop_gap_m": 14.355802083434474,
+      "gps_rmse_first_fix_m": 13.696841906290672,
+      "gps_last_fix_error_m": 13.77466448861099,
+      "gps_rmse_settled_origin_m": 16.407932972228302
+    },
+    "fixed_startup": {
+      "steps": 282,
+      "distance_m": 192.77520000000095,
+      "live_distance_m": 192.77520000000095,
+      "first_step_s": 9.542014908,
+      "imu_loop_gap_m": 6.94913846476805,
+      "gps_rmse_first_fix_m": 9.903355014337173,
+      "gps_last_fix_error_m": 9.664307120038366,
+      "gps_rmse_settled_origin_m": 8.110397076257753
+    }
+  }
+}

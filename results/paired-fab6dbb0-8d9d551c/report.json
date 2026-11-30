@@ -1,0 +1,493 @@
+{
+  "pair_verified": true,
+  "baseline": "Recorded IMU with GPS withheld; fixed .70 m per-step control",
+  "anchor": "Translate each IMU leg to first accepted GPS fix. No rotation or scale fitted for scoring.",
+  "time_between_legs_s": 29.090114468,
+  "gps_start_end_closure_m": 3.0160720394445137,
+  "gps_exit_join_m": 22.07487271036975,
+  "legs": {
+    "outbound": {
+      "session_id": "fab6dbb0-ca99-4221-a0a0-2400cbd604d4",
+      "input_sha256": "e743f9b3aa98617c558517cf389c34c104e1a7bb916266a339a527502828bd73",
+      "app_version": "0.6.1",
+      "duration_s": 164.868245874,
+      "recorded_imu_calibration": {
+        "heading_offset_deg": 0,
+        "height_scale": 1
+      },
+      "recorded_step_length": {
+        "algorithm": "amplitude_v1",
+        "coefficient": 0.4,
+        "fallback_m": 0.7,
+        "calibration_session_id": null,
+        "window_s": 0.8,
+        "limits_m": [
+          0.25,
+          1.2
+        ],
+        "ground_truth_accuracy": "NOT MEASURED"
+      },
+      "live_diagnostics": {
+        "detected_steps": 276,
+        "plotted_steps": 276,
+        "skipped_steps": 0,
+        "pending_steps": 0,
+        "accelerometer_causal_check_steps": 291,
+        "accelerometer_check_had_gap": false,
+        "ground_truth_accuracy": "not_measured"
+      },
+      "imu_steps": 276,
+      "full_imu_path_m": 168.37622226002236,
+      "mean_imu_step_length_m": 0.6100587763044288,
+      "gps_total": 164,
+      "gps_accepted": 163,
+      "gps_scored": 162,
+      "first_gps_s": 2.398492082,
+      "last_gps_s": 164.398489729,
+      "median_reported_horizontal_accuracy_m": 3.7900925,
+      "gps_displacement_m": 141.82370903570683,
+      "gps_bearing_deg": 339.3738379178746,
+      "gps_10s_chord_sum_m": 199.14836617517423,
+      "recorded_pdr": {
+        "rmse_m": 59.73633919993146,
+        "last_fix_error_m": 83.07752642229062,
+        "last_fix_error_east_m": -51.114235466103814,
+        "last_fix_error_north_m": -65.49206310051693,
+        "displacement_m": 121.39734797384732,
+        "bearing_deg": 303.6341793122239,
+        "bearing_error_deg": -35.739658605650675,
+        "10s_chord_sum_m": 166.84358685937127
+      },
+      "fixed_070_pdr": {
+        "rmse_m": 61.31332727530361,
+        "last_fix_error_m": 86.84139897455142,
+        "last_fix_error_east_m": -66.0792072664388,
+        "last_fix_error_north_m": -56.34684501279769,
+        "displacement_m": 138.92411626458113,
+        "bearing_deg": 303.35591625439565,
+        "bearing_error_deg": -36.017921663478944,
+        "10s_chord_sum_m": 191.4333876232759
+      },
+      "direction_windows": [
+        {
+          "start_s": 2.398492082,
+          "end_s": 22.398217127,
+          "gps_displacement_m": 19.84489125328232,
+          "imu_displacement_m": 10.645281109193878,
+          "gps_bearing_deg": 340.27741090549426,
+          "imu_bearing_deg": 303.4500726677507,
+          "bearing_error_deg": -36.82733823774356,
+          "gps_endpoint_reported_horizontal_accuracy_m": [
+            4.9879804,
+            3.7900925
+          ]
+        },
+        {
+          "start_s": 22.398217127,
+          "end_s": 42.398414671,
+          "gps_displacement_m": 24.078458173994253,
+          "imu_displacement_m": 21.307219467597683,
+          "gps_bearing_deg": 347.544449663152,
+          "imu_bearing_deg": 308.060129565672,
+          "bearing_error_deg": -39.48432009748001,
+          "gps_endpoint_reported_horizontal_accuracy_m": [
+            3.7900925,
+            3.7900925
+          ]
+        },
+        {
+          "start_s": 42.398414671,
+          "end_s": 62.398239455,
+          "gps_displacement_m": 26.85913010013347,
+          "imu_displacement_m": 22.79551148745743,
+          "gps_bearing_deg": 3.2213247720482543,
+          "imu_bearing_deg": 325.84380062663854,
+          "bearing_error_deg": -37.37752414540972,
+          "gps_endpoint_reported_horizontal_accuracy_m": [
+            3.7900925,
+            3.7900925
+          ]
+        },
+        {
+          "start_s": 62.398239455,
+          "end_s": 82.398475906,
+          "gps_displacement_m": 25.177146205277932,
+          "imu_displacement_m": 22.626125613524334,
+          "gps_bearing_deg": 351.25917686296185,
+          "imu_bearing_deg": 317.6391838611263,
+          "bearing_error_deg": -33.61999300183555,
+          "gps_endpoint_reported_horizontal_accuracy_m": [
+            3.7900925,
+            3.7900925
+          ]
+        },
+        {
+          "start_s": 82.398475906,
+          "end_s": 102.398406211,
+          "gps_displacement_m": 26.449128569656313,
+          "imu_displacement_m": 22.69920499301587,
+          "gps_bearing_deg": 359.60117399369966,
+          "imu_bearing_deg": 329.8603025015369,
+          "bearing_error_deg": -29.74087149216274,
+          "gps_endpoint_reported_horizontal_accuracy_m": [
+            3.7900925,
+            3.7900925
+          ]
+        },
+        {
+          "start_s": 102.398406211,
+          "end_s": 122.397894589,
+          "gps_displacement_m": 25.23844733806494,
+          "imu_displacement_m": 21.85983897978593,
+          "gps_bearing_deg": 349.4880275159295,
+          "imu_bearing_deg": 321.43576186348156,
+          "bearing_error_deg": -28.052265652447943,
+          "gps_endpoint_reported_horizontal_accuracy_m": [
+            3.7900925,
+            3.7900925
+          ]
+        },
+        {
+          "start_s": 122.397894589,
+          "end_s": 142.398056039,
+          "gps_displacement_m": 25.73516881278031,
+          "imu_displacement_m": 22.18549432302989,
+          "gps_bearing_deg": 294.24822457845687,
+          "imu_bearing_deg": 263.27662807408825,
+          "bearing_error_deg": -30.97159650436862,
+          "gps_endpoint_reported_horizontal_accuracy_m": [
+            3.7900925,
+            3.7900925
+          ]
+        },
+        {
+          "start_s": 142.398056039,
+          "end_s": 162.398206344,
+          "gps_displacement_m": 22.128144558860185,
+          "imu_displacement_m": 20.391632470780817,
+          "gps_bearing_deg": 196.44731972984405,
+          "imu_bearing_deg": 179.14243314832893,
+          "bearing_error_deg": -17.30488658151512,
+          "gps_endpoint_reported_horizontal_accuracy_m": [
+            3.7900925,
+            3.7900925
+          ]
+        }
+      ],
+      "height": {
+        "gps_altitude_count": 163,
+        "gps_vertical_accuracy_5m_or_better_with_pressure": 161,
+        "median_reported_vertical_accuracy_m": 2.5,
+        "barometric_end_minus_start_m": 5.472031203669644,
+        "barometric_relative_span_m": 5.64743003103689,
+        "all_horizontal_accepted_gps_altitude_span_m": 5.4744873046875,
+        "first_usable_s": 4.398183592,
+        "last_usable_s": 164.398489729,
+        "matched_gps_change_m": -1.80877685546875,
+        "matched_barometric_change_m": 5.377084433707309,
+        "relative_agreement_rmse_m": 1.8203065331350805,
+        "matched_gps_span_m": 5.4744873046875,
+        "matched_barometric_span_m": 5.600463336099639
+      },
+      "sensor_checks": {
+        "check_version": "consistency_v1",
+        "schema_valid": true,
+        "synthetic": false,
+        "session_id": "fab6dbb0-ca99-4221-a0a0-2400cbd604d4",
+        "ground_truth_accuracy": "NOT MEASURED",
+        "streams": {
+          "accelerometer": {
+            "count": 19643,
+            "max_gap_s": 0.021297031,
+            "unreliable_accuracy_rows": 0
+          },
+          "annotation": {
+            "count": 2,
+            "max_gap_s": 164.868245874,
+            "unreliable_accuracy_rows": 0
+          },
+          "gyroscope": {
+            "count": 19630,
+            "max_gap_s": 0.037452136,
+            "unreliable_accuracy_rows": 0
+          },
+          "magnetometer": {
+            "count": 8241,
+            "max_gap_s": 0.020000394,
+            "unreliable_accuracy_rows": 0
+          },
+          "pressure": {
+            "count": 1030,
+            "max_gap_s": 0.160014584,
+            "unreliable_accuracy_rows": 0
+          },
+          "rotation_vector": {
+            "count": 16464,
+            "max_gap_s": 0.041487188,
+            "unreliable_accuracy_rows": 0
+          },
+          "step_detector": {
+            "count": 276,
+            "max_gap_s": 0.774402187,
+            "unreliable_accuracy_rows": 0
+          }
+        },
+        "step_agreement": {
+          "detector_events": 276,
+          "accelerometer_peaks": 290,
+          "interpretation": "Agreement is not true step count; neither method is ground truth",
+          "detector_registered": true,
+          "peak_minus_detector_count": 14,
+          "absolute_difference_fraction_of_detector": 0.050724637681159424
+        },
+        "heading_agreement": {
+          "available": true,
+          "continuous_overlap_s": 164.805000035,
+          "max_interpolation_gap_s": 0.1,
+          "rotation_heading_change_deg": -102.76514986988305,
+          "gyro_predicted_heading_change_deg": -121.0668320584992,
+          "net_difference_deg": 18.30168218861613,
+          "one_second_residual_rms_deg": 0.7857803387761886,
+          "interpretation": "Internal cross-signal consistency only; RV fusion uses IMU, so this is not independent angular accuracy"
+        },
+        "parameters": {
+          "accelerometer_peak_prominence_m_s2": 0.8,
+          "heading_interpolation_gap_s": 0.1,
+          "height_baseline_s": 3,
+          "height_tau_s": 1,
+          "height_gap_s": 2
+        }
+      }
+    },
+    "return": {
+      "session_id": "8d9d551c-5746-45d0-8e95-ba4d0018ecd9",
+      "input_sha256": "f554584727df0acc126a9f5ef29b163ce38e066130d8846d4b35504d1650646b",
+      "app_version": "0.6.1",
+      "duration_s": 171.670883112,
+      "recorded_imu_calibration": {
+        "heading_offset_deg": 0,
+        "height_scale": 1
+      },
+      "recorded_step_length": {
+        "algorithm": "amplitude_v1",
+        "coefficient": 0.4,
+        "fallback_m": 0.7,
+        "calibration_session_id": null,
+        "window_s": 0.8,
+        "limits_m": [
+          0.25,
+          1.2
+        ],
+        "ground_truth_accuracy": "NOT MEASURED"
+      },
+      "live_diagnostics": {
+        "detected_steps": 289,
+        "plotted_steps": 289,
+        "skipped_steps": 0,
+        "pending_steps": 0,
+        "accelerometer_causal_check_steps": 300,
+        "accelerometer_check_had_gap": false,
+        "ground_truth_accuracy": "not_measured"
+      },
+      "imu_steps": 289,
+      "full_imu_path_m": 175.54844315755292,
+      "mean_imu_step_length_m": 0.6074340593686952,
+      "gps_total": 171,
+      "gps_accepted": 171,
+      "gps_scored": 170,
+      "first_gps_s": 1.03048474,
+      "last_gps_s": 171.438868112,
+      "median_reported_horizontal_accuracy_m": 3.7900925,
+      "gps_displacement_m": 163.47113168200252,
+      "gps_bearing_deg": 164.0703159336281,
+      "gps_10s_chord_sum_m": 195.2535862110312,
+      "recorded_pdr": {
+        "rmse_m": 26.763038434445722,
+        "last_fix_error_m": 39.576166438698365,
+        "last_fix_error_east_m": -15.838465242702611,
+        "last_fix_error_north_m": 36.26866372971654,
+        "displacement_m": 124.36019739752693,
+        "bearing_deg": 166.50185146796488,
+        "bearing_error_deg": 2.431535534336774,
+        "10s_chord_sum_m": 172.44765428888948
+      },
+      "fixed_070_pdr": {
+        "rmse_m": 19.96360920037492,
+        "last_fix_error_m": 21.31156041710498,
+        "last_fix_error_east_m": -10.979288302826888,
+        "last_fix_error_north_m": 18.2657558227226,
+        "displacement_m": 143.00097471962366,
+        "bearing_deg": 166.2923724726882,
+        "bearing_error_deg": 2.2220565390601053,
+        "10s_chord_sum_m": 198.69084983470285
+      },
+      "direction_windows": [
+        {
+          "start_s": 41.439104256,
+          "end_s": 61.439236852,
+          "gps_displacement_m": 23.259585933526722,
+          "imu_displacement_m": 20.255977586649678,
+          "gps_bearing_deg": 142.42505773781127,
+          "imu_bearing_deg": 145.65878029342733,
+          "bearing_error_deg": 3.2337225556160547,
+          "gps_endpoint_reported_horizontal_accuracy_m": [
+            3.7900925,
+            3.7900925
+          ]
+        },
+        {
+          "start_s": 61.439236852,
+          "end_s": 81.438434709,
+          "gps_displacement_m": 25.591517991879467,
+          "imu_displacement_m": 22.77290679593895,
+          "gps_bearing_deg": 181.10481584243783,
+          "imu_bearing_deg": 185.73225731767508,
+          "bearing_error_deg": 4.627441475237248,
+          "gps_endpoint_reported_horizontal_accuracy_m": [
+            3.7900925,
+            3.7900925
+          ]
+        },
+        {
+          "start_s": 81.438434709,
+          "end_s": 101.438386576,
+          "gps_displacement_m": 25.091907338851524,
+          "imu_displacement_m": 22.270760500741485,
+          "gps_bearing_deg": 175.9035269626602,
+          "imu_bearing_deg": 181.52134657446004,
+          "bearing_error_deg": 5.617819611799831,
+          "gps_endpoint_reported_horizontal_accuracy_m": [
+            3.7900925,
+            3.7900925
+          ]
+        },
+        {
+          "start_s": 101.438386576,
+          "end_s": 121.438962819,
+          "gps_displacement_m": 23.830424892459305,
+          "imu_displacement_m": 21.050564843534833,
+          "gps_bearing_deg": 179.67194357215445,
+          "imu_bearing_deg": 181.39489910747363,
+          "bearing_error_deg": 1.722955535319187,
+          "gps_endpoint_reported_horizontal_accuracy_m": [
+            3.7900925,
+            3.7900925
+          ]
+        },
+        {
+          "start_s": 121.438962819,
+          "end_s": 141.438265624,
+          "gps_displacement_m": 25.181641961241244,
+          "imu_displacement_m": 21.14231960943926,
+          "gps_bearing_deg": 169.7450865858563,
+          "imu_bearing_deg": 173.98102674653717,
+          "bearing_error_deg": 4.235940160680855,
+          "gps_endpoint_reported_horizontal_accuracy_m": [
+            3.7900925,
+            3.7900925
+          ]
+        },
+        {
+          "start_s": 141.438265624,
+          "end_s": 161.438879626,
+          "gps_displacement_m": 24.502450788141566,
+          "imu_displacement_m": 21.888252330687685,
+          "gps_bearing_deg": 168.05612207723547,
+          "imu_bearing_deg": 176.567229128348,
+          "bearing_error_deg": 8.511107051112532,
+          "gps_endpoint_reported_horizontal_accuracy_m": [
+            3.7900925,
+            3.7900925
+          ]
+        }
+      ],
+      "height": {
+        "gps_altitude_count": 171,
+        "gps_vertical_accuracy_5m_or_better_with_pressure": 167,
+        "median_reported_vertical_accuracy_m": 2.5,
+        "barometric_end_minus_start_m": -3.96173945932199,
+        "barometric_relative_span_m": 4.681804256861483,
+        "all_horizontal_accepted_gps_altitude_span_m": 17.80694580078122,
+        "first_usable_s": 3.440261874,
+        "last_usable_s": 171.438868112,
+        "matched_gps_change_m": -13.901000976562472,
+        "matched_barometric_change_m": -3.939446255048866,
+        "relative_agreement_rmse_m": 8.026323268796002,
+        "matched_gps_span_m": 14.165344238281222,
+        "matched_barometric_span_m": 4.625426645265835
+      },
+      "sensor_checks": {
+        "check_version": "consistency_v1",
+        "schema_valid": true,
+        "synthetic": false,
+        "session_id": "8d9d551c-5746-45d0-8e95-ba4d0018ecd9",
+        "ground_truth_accuracy": "NOT MEASURED",
+        "streams": {
+          "accelerometer": {
+            "count": 20446,
+            "max_gap_s": 0.021987135,
+            "unreliable_accuracy_rows": 0
+          },
+          "annotation": {
+            "count": 2,
+            "max_gap_s": 171.670883112,
+            "unreliable_accuracy_rows": 0
+          },
+          "gyroscope": {
+            "count": 20431,
+            "max_gap_s": 0.038476406,
+            "unreliable_accuracy_rows": 0
+          },
+          "magnetometer": {
+            "count": 8582,
+            "max_gap_s": 0.020000133,
+            "unreliable_accuracy_rows": 0
+          },
+          "pressure": {
+            "count": 1085,
+            "max_gap_s": 0.160008334,
+            "unreliable_accuracy_rows": 0
+          },
+          "rotation_vector": {
+            "count": 17143,
+            "max_gap_s": 0.043692188,
+            "unreliable_accuracy_rows": 0
+          },
+          "step_detector": {
+            "count": 289,
+            "max_gap_s": 1.360748958,
+            "unreliable_accuracy_rows": 0
+          }
+        },
+        "step_agreement": {
+          "detector_events": 289,
+          "accelerometer_peaks": 297,
+          "interpretation": "Agreement is not true step count; neither method is ground truth",
+          "detector_registered": true,
+          "peak_minus_detector_count": 8,
+          "absolute_difference_fraction_of_detector": 0.02768166089965398
+        },
+        "heading_agreement": {
+          "available": true,
+          "continuous_overlap_s": 171.615000088,
+          "max_interpolation_gap_s": 0.1,
+          "rotation_heading_change_deg": 175.28376975722716,
+          "gyro_predicted_heading_change_deg": 141.48146782095574,
+          "net_difference_deg": 33.802301936271405,
+          "one_second_residual_rms_deg": 0.8892966390395266,
+          "interpretation": "Internal cross-signal consistency only; RV fusion uses IMU, so this is not independent angular accuracy"
+        },
+        "parameters": {
+          "accelerometer_peak_prominence_m_s2": 0.8,
+          "heading_interpolation_gap_s": 0.1,
+          "height_baseline_s": 3,
+          "height_tau_s": 1,
+          "height_gap_s": 2
+        }
+      }
+    }
+  },
+  "full_imu_xy_closure_m": 89.92037710929579,
+  "full_barometric_height_closure_m": 1.5102917443476542,
+  "development_fit_status": "No usable altitude calibration. Use 0.6.1 GPS capture on an open-sky slope with a meaningful elevation change and good vertical accuracy."
+}

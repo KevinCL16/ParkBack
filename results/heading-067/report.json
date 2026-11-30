@@ -1,0 +1,283 @@
+{
+  "44e0a48d": {
+    "recording_version": "0.6.5",
+    "preset": "O1",
+    "duration_s": 218.854343042,
+    "input_sha256": "558d3b714950e85a98909621f89e57f2b6d6e213b667d53c0cb701f7ec16f622",
+    "last_recorded_step_length_m": 0.707,
+    "steps": 309,
+    "skipped_steps": 0,
+    "gps_total": 218,
+    "gps_accepted": 218,
+    "median_reported_gps_accuracy_m": 3.7900925,
+    "gps_end_to_start_anchor_m": 6.575278928356816,
+    "anchor_spread_m": 0.2098220634310756,
+    "mark_seconds": {
+      "walking": [
+        9.081082028
+      ],
+      "stationary": [
+        210.84673643
+      ],
+      "waypoint": [
+        82.101728198,
+        86.388991374,
+        105.480026991,
+        112.729231363,
+        184.305606805,
+        187.692392897
+      ],
+      "turn_left": [],
+      "turn_right": []
+    },
+    "gyro_diagnostics": {
+      "stationary_bias_used": false,
+      "magnetometer_gated_samples": 199,
+      "gap_resets": 0,
+      "rotation_samples": 21881
+    },
+    "original": {
+      "imu_start_end_m": 15.680002919976266,
+      "gps_rmse_m": 19.042728428811717,
+      "gps_scored": 202,
+      "gps_final_residual_m": 15.54374702289106,
+      "windows": [
+        {
+          "start_s": 9.272232965,
+          "end_s": 29.272583999,
+          "signed_bearing_error_deg": -11.914985115864242
+        },
+        {
+          "start_s": 29.272583999,
+          "end_s": 49.271873575,
+          "signed_bearing_error_deg": -10.253292594882332
+        },
+        {
+          "start_s": 49.271873575,
+          "end_s": 69.271938828,
+          "signed_bearing_error_deg": -9.723976899407255
+        },
+        {
+          "start_s": 69.271938828,
+          "end_s": 89.272395227,
+          "signed_bearing_error_deg": -15.772446884566973
+        },
+        {
+          "start_s": 89.272395227,
+          "end_s": 109.272338084,
+          "signed_bearing_error_deg": -17.05894585636104
+        },
+        {
+          "start_s": 109.272338084,
+          "end_s": 129.272180888,
+          "signed_bearing_error_deg": -5.0130919717559745
+        },
+        {
+          "start_s": 129.272180888,
+          "end_s": 149.272294579,
+          "signed_bearing_error_deg": -0.03193665262214426
+        },
+        {
+          "start_s": 149.272294579,
+          "end_s": 169.271663217,
+          "signed_bearing_error_deg": 0.6479724960227866
+        },
+        {
+          "start_s": 169.271663217,
+          "end_s": 189.271935709,
+          "signed_bearing_error_deg": -3.0647668574375975
+        },
+        {
+          "start_s": 189.271935709,
+          "end_s": 209.272553514,
+          "signed_bearing_error_deg": -15.761574097993448
+        }
+      ]
+    },
+    "candidate": {
+      "imu_start_end_m": 14.36758381998343,
+      "gps_rmse_m": 18.29036659799997,
+      "gps_scored": 202,
+      "gps_final_residual_m": 14.019857840795714,
+      "windows": [
+        {
+          "start_s": 9.272232965,
+          "end_s": 29.272583999,
+          "signed_bearing_error_deg": -11.794729321620366
+        },
+        {
+          "start_s": 29.272583999,
+          "end_s": 49.271873575,
+          "signed_bearing_error_deg": -9.904918734656656
+        },
+        {
+          "start_s": 49.271873575,
+          "end_s": 69.271938828,
+          "signed_bearing_error_deg": -9.669767611516207
+        },
+        {
+          "start_s": 69.271938828,
+          "end_s": 89.272395227,
+          "signed_bearing_error_deg": -15.880267468517461
+        },
+        {
+          "start_s": 89.272395227,
+          "end_s": 109.272338084,
+          "signed_bearing_error_deg": -15.944728924686661
+        },
+        {
+          "start_s": 109.272338084,
+          "end_s": 129.272180888,
+          "signed_bearing_error_deg": -6.999707294058328
+        },
+        {
+          "start_s": 129.272180888,
+          "end_s": 149.272294579,
+          "signed_bearing_error_deg": -1.3086788471290327
+        },
+        {
+          "start_s": 149.272294579,
+          "end_s": 169.271663217,
+          "signed_bearing_error_deg": 0.4533413429361532
+        },
+        {
+          "start_s": 169.271663217,
+          "end_s": 189.271935709,
+          "signed_bearing_error_deg": -3.1811584986293577
+        },
+        {
+          "start_s": 189.271935709,
+          "end_s": 209.272553514,
+          "signed_bearing_error_deg": -16.032498055358282
+        }
+      ]
+    }
+  },
+  "ce155291": {
+    "recording_version": "0.6.5",
+    "preset": "O2",
+    "duration_s": 180.756074306,
+    "input_sha256": "e081468d8994221021b3db7c5199bc5a6cc0351d7b44c1fbce66c529dcc29d5e",
+    "last_recorded_step_length_m": 0.741,
+    "steps": 313,
+    "skipped_steps": 0,
+    "gps_total": 180,
+    "gps_accepted": 180,
+    "median_reported_gps_accuracy_m": 3.7900925,
+    "gps_end_to_start_anchor_m": 2.4983812530977345,
+    "anchor_spread_m": 0.6991156593068077,
+    "mark_seconds": {
+      "walking": [
+        10.512073433
+      ],
+      "stationary": [
+        173.215370403
+      ],
+      "waypoint": [],
+      "turn_left": [],
+      "turn_right": []
+    },
+    "gyro_diagnostics": {
+      "stationary_bias_used": false,
+      "magnetometer_gated_samples": 1279,
+      "gap_resets": 0,
+      "rotation_samples": 18056
+    },
+    "original": {
+      "imu_start_end_m": 4.911030950548251,
+      "gps_rmse_m": 4.59717764176254,
+      "gps_scored": 162,
+      "gps_final_residual_m": 3.48104824492642,
+      "windows": [
+        {
+          "start_s": 10.267389058,
+          "end_s": 30.267576863,
+          "signed_bearing_error_deg": -7.876193782887491
+        },
+        {
+          "start_s": 30.267576863,
+          "end_s": 50.267924668,
+          "signed_bearing_error_deg": -0.317721756631168
+        },
+        {
+          "start_s": 50.267924668,
+          "end_s": 70.268055546,
+          "signed_bearing_error_deg": -4.683755053690386
+        },
+        {
+          "start_s": 70.268055546,
+          "end_s": 90.267547778,
+          "signed_bearing_error_deg": -3.203295779925443
+        },
+        {
+          "start_s": 90.267547778,
+          "end_s": 110.267926677,
+          "signed_bearing_error_deg": -6.757907408211015
+        },
+        {
+          "start_s": 110.267926677,
+          "end_s": 130.267797242,
+          "signed_bearing_error_deg": -7.740596117403454
+        },
+        {
+          "start_s": 130.267797242,
+          "end_s": 150.268072286,
+          "signed_bearing_error_deg": -0.9722018086701751
+        },
+        {
+          "start_s": 150.268072286,
+          "end_s": 170.267137591,
+          "signed_bearing_error_deg": 8.43045758768334
+        }
+      ]
+    },
+    "candidate": {
+      "imu_start_end_m": 4.357002611757473,
+      "gps_rmse_m": 4.654344345849686,
+      "gps_scored": 162,
+      "gps_final_residual_m": 4.341150738445184,
+      "windows": [
+        {
+          "start_s": 10.267389058,
+          "end_s": 30.267576863,
+          "signed_bearing_error_deg": -7.04778934310462
+        },
+        {
+          "start_s": 30.267576863,
+          "end_s": 50.267924668,
+          "signed_bearing_error_deg": 0.18542242479491744
+        },
+        {
+          "start_s": 50.267924668,
+          "end_s": 70.268055546,
+          "signed_bearing_error_deg": -4.211848701768844
+        },
+        {
+          "start_s": 70.268055546,
+          "end_s": 90.267547778,
+          "signed_bearing_error_deg": -2.870199117338243
+        },
+        {
+          "start_s": 90.267547778,
+          "end_s": 110.267926677,
+          "signed_bearing_error_deg": -6.580088909959328
+        },
+        {
+          "start_s": 110.267926677,
+          "end_s": 130.267797242,
+          "signed_bearing_error_deg": -8.745376550703044
+        },
+        {
+          "start_s": 130.267797242,
+          "end_s": 150.268072286,
+          "signed_bearing_error_deg": -3.6843902386401233
+        },
+        {
+          "start_s": 150.268072286,
+          "end_s": 170.267137591,
+          "signed_bearing_error_deg": 6.738863904775381
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,547 @@
+{
+  "linked_pair": true,
+  "gap_between_legs_s": 11.085095205,
+  "outbound": {
+    "session_id": "77e0f62b-74e9-4aeb-b472-928c9ecb16f6",
+    "input_sha256": "5751e802c254f2d25ac3575c237413579e02da0de2438574b8793707e0312eb6",
+    "duration_s": 71.226611535,
+    "app_version": "0.5.0",
+    "recorded_step_settings": {
+      "algorithm": "amplitude_v1",
+      "coefficient": 0.4,
+      "fallback_m": 0.7,
+      "calibration_session_id": null,
+      "window_s": 0.8,
+      "limits_m": [
+        0.25,
+        1.2
+      ],
+      "ground_truth_accuracy": "NOT MEASURED"
+    },
+    "recorded_live_diagnostics": {
+      "detected_steps": 122,
+      "plotted_steps": 122,
+      "skipped_steps": 0,
+      "pending_steps": 0,
+      "accelerometer_causal_check_steps": 132,
+      "accelerometer_check_had_gap": false,
+      "ground_truth_accuracy": "not_measured"
+    },
+    "mode_results": {
+      "recorded_auto": {
+        "schema_version": 1,
+        "synthetic": false,
+        "session_id": "77e0f62b-74e9-4aeb-b472-928c9ecb16f6",
+        "step_source": "step_detector",
+        "step_count": 122,
+        "step_length_m": 0.6432045677955217,
+        "length_mode": "amplitude_v1",
+        "length_diagnostics": {
+          "fallback_steps": 0,
+          "clipped_steps": 0
+        },
+        "step_coefficient": 0.4,
+        "distance_m": 78.47095727105365,
+        "endpoint_east_m": 42.1037419099187,
+        "endpoint_north_m": -22.59846997693235,
+        "max_heading_gap_s": 0.5,
+        "accel_prominence_m_s2": 0.8,
+        "sensor_event_counts": {
+          "accelerometer": 8496,
+          "gyroscope": 8492,
+          "rotation_vector": 7114,
+          "magnetometer": 3559,
+          "pressure": 457,
+          "step_detector": 122,
+          "annotation": 2
+        },
+        "coordinate_frame": "east_north_up_magnetic",
+        "warnings": [
+          "Auto step length is a magnitude-amplitude heuristic; scale is UNCALIBRATED; no physical accuracy guarantee.",
+          "Phone alignment assumed; magnetic distortion and sensor fusion error are not corrected."
+        ]
+      },
+      "fixed_070": {
+        "schema_version": 1,
+        "synthetic": false,
+        "session_id": "77e0f62b-74e9-4aeb-b472-928c9ecb16f6",
+        "step_source": "step_detector",
+        "step_count": 122,
+        "step_length_m": 0.7,
+        "length_mode": "fixed",
+        "length_diagnostics": {},
+        "step_coefficient": null,
+        "distance_m": 85.39999999999999,
+        "endpoint_east_m": 46.111011829881804,
+        "endpoint_north_m": -24.589481250214046,
+        "max_heading_gap_s": 0.5,
+        "accel_prominence_m_s2": 0.8,
+        "sensor_event_counts": {
+          "accelerometer": 8496,
+          "gyroscope": 8492,
+          "rotation_vector": 7114,
+          "magnetometer": 3559,
+          "pressure": 457,
+          "step_detector": 122,
+          "annotation": 2
+        },
+        "coordinate_frame": "east_north_up_magnetic",
+        "warnings": [
+          "Phone alignment assumed; magnetic distortion and sensor fusion error are not corrected."
+        ]
+      },
+      "fixed_at_auto_mean": {
+        "schema_version": 1,
+        "synthetic": false,
+        "session_id": "77e0f62b-74e9-4aeb-b472-928c9ecb16f6",
+        "step_source": "step_detector",
+        "step_count": 122,
+        "step_length_m": 0.6432045677955217,
+        "length_mode": "fixed",
+        "length_diagnostics": {},
+        "step_coefficient": null,
+        "distance_m": 78.47095727105365,
+        "endpoint_east_m": 42.36973347807615,
+        "endpoint_north_m": -22.59438094265716,
+        "max_heading_gap_s": 0.5,
+        "accel_prominence_m_s2": 0.8,
+        "sensor_event_counts": {
+          "accelerometer": 8496,
+          "gyroscope": 8492,
+          "rotation_vector": 7114,
+          "magnetometer": 3559,
+          "pressure": 457,
+          "step_detector": 122,
+          "annotation": 2
+        },
+        "coordinate_frame": "east_north_up_magnetic",
+        "warnings": [
+          "Phone alignment assumed; magnetic distortion and sensor fusion error are not corrected."
+        ]
+      }
+    },
+    "auto_lengths_quantiles_m": {
+      "0": 0.5691078128135383,
+      "0.1": 0.6140051887093834,
+      "0.5": 0.6419784816980272,
+      "0.9": 0.6807814733290544,
+      "1": 0.7051425802624784
+    },
+    "checks": {
+      "check_version": "consistency_v1",
+      "schema_valid": true,
+      "synthetic": false,
+      "session_id": "77e0f62b-74e9-4aeb-b472-928c9ecb16f6",
+      "ground_truth_accuracy": "NOT MEASURED",
+      "streams": {
+        "accelerometer": {
+          "count": 8496,
+          "max_gap_s": 0.015334375,
+          "unreliable_accuracy_rows": 0
+        },
+        "annotation": {
+          "count": 2,
+          "max_gap_s": 71.226611535,
+          "unreliable_accuracy_rows": 0
+        },
+        "gyroscope": {
+          "count": 8492,
+          "max_gap_s": 0.028653385,
+          "unreliable_accuracy_rows": 0
+        },
+        "magnetometer": {
+          "count": 3559,
+          "max_gap_s": 0.02,
+          "unreliable_accuracy_rows": 0
+        },
+        "pressure": {
+          "count": 457,
+          "max_gap_s": 0.160012761,
+          "unreliable_accuracy_rows": 0
+        },
+        "rotation_vector": {
+          "count": 7114,
+          "max_gap_s": 0.030153697,
+          "unreliable_accuracy_rows": 0
+        },
+        "step_detector": {
+          "count": 122,
+          "max_gap_s": 1.276937865,
+          "unreliable_accuracy_rows": 0
+        }
+      },
+      "step_agreement": {
+        "detector_events": 122,
+        "accelerometer_peaks": 131,
+        "interpretation": "Agreement is not true step count; neither method is ground truth",
+        "detector_registered": true,
+        "peak_minus_detector_count": 9,
+        "absolute_difference_fraction_of_detector": 0.07377049180327869
+      },
+      "heading_agreement": {
+        "available": true,
+        "continuous_overlap_s": 71.164999196,
+        "max_interpolation_gap_s": 0.1,
+        "rotation_heading_change_deg": 54.48234164833897,
+        "gyro_predicted_heading_change_deg": 53.64549359617695,
+        "net_difference_deg": 0.8368480521620336,
+        "one_second_residual_rms_deg": 1.0195410188760725,
+        "interpretation": "Internal cross-signal consistency only; RV fusion uses IMU, so this is not independent angular accuracy"
+      },
+      "parameters": {
+        "accelerometer_peak_prominence_m_s2": 0.8,
+        "heading_interpolation_gap_s": 0.1,
+        "height_baseline_s": 3,
+        "height_tau_s": 1,
+        "height_gap_s": 2
+      },
+      "relative_height": {
+        "algorithm": "baro_delta_v1",
+        "baseline_window_s": 3,
+        "smoothing_tau_s": 1,
+        "max_pressure_gap_s": 2,
+        "requires_floor_height": false,
+        "calibrated": true,
+        "reference_pressure_hpa": 999.137935,
+        "sample_count": 457,
+        "output_points": 438,
+        "final_relative_height_m": -4.920112740598398,
+        "warnings": []
+      }
+    }
+  },
+  "return": {
+    "session_id": "f0d6213c-d83a-4e78-9c37-a0f179108a4b",
+    "input_sha256": "4dc7fba100f9ac551515a885ea12cab11e78e770759e338477a185ebe13128a2",
+    "duration_s": 78.405654136,
+    "app_version": "0.5.0",
+    "recorded_step_settings": {
+      "algorithm": "amplitude_v1",
+      "coefficient": 0.4,
+      "fallback_m": 0.7,
+      "calibration_session_id": null,
+      "window_s": 0.8,
+      "limits_m": [
+        0.25,
+        1.2
+      ],
+      "ground_truth_accuracy": "NOT MEASURED"
+    },
+    "recorded_live_diagnostics": {
+      "detected_steps": 127,
+      "plotted_steps": 127,
+      "skipped_steps": 0,
+      "pending_steps": 0,
+      "accelerometer_causal_check_steps": 138,
+      "accelerometer_check_had_gap": false,
+      "ground_truth_accuracy": "not_measured"
+    },
+    "mode_results": {
+      "recorded_auto": {
+        "schema_version": 1,
+        "synthetic": false,
+        "session_id": "f0d6213c-d83a-4e78-9c37-a0f179108a4b",
+        "step_source": "step_detector",
+        "step_count": 127,
+        "step_length_m": 0.6216146123793759,
+        "length_mode": "amplitude_v1",
+        "length_diagnostics": {
+          "fallback_steps": 0,
+          "clipped_steps": 0
+        },
+        "step_coefficient": 0.4,
+        "distance_m": 78.94505577218074,
+        "endpoint_east_m": -31.399363220635358,
+        "endpoint_north_m": 22.56686552106298,
+        "max_heading_gap_s": 0.5,
+        "accel_prominence_m_s2": 0.8,
+        "sensor_event_counts": {
+          "accelerometer": 9319,
+          "gyroscope": 9306,
+          "rotation_vector": 7822,
+          "magnetometer": 3918,
+          "pressure": 501,
+          "step_detector": 127,
+          "annotation": 2
+        },
+        "coordinate_frame": "east_north_up_magnetic",
+        "warnings": [
+          "Auto step length is a magnitude-amplitude heuristic; scale is UNCALIBRATED; no physical accuracy guarantee.",
+          "Phone alignment assumed; magnetic distortion and sensor fusion error are not corrected."
+        ]
+      },
+      "fixed_070": {
+        "schema_version": 1,
+        "synthetic": false,
+        "session_id": "f0d6213c-d83a-4e78-9c37-a0f179108a4b",
+        "step_source": "step_detector",
+        "step_count": 127,
+        "step_length_m": 0.7,
+        "length_mode": "fixed",
+        "length_diagnostics": {},
+        "step_coefficient": null,
+        "distance_m": 88.89999999999999,
+        "endpoint_east_m": -35.315275066142014,
+        "endpoint_north_m": 25.15538140678225,
+        "max_heading_gap_s": 0.5,
+        "accel_prominence_m_s2": 0.8,
+        "sensor_event_counts": {
+          "accelerometer": 9319,
+          "gyroscope": 9306,
+          "rotation_vector": 7822,
+          "magnetometer": 3918,
+          "pressure": 501,
+          "step_detector": 127,
+          "annotation": 2
+        },
+        "coordinate_frame": "east_north_up_magnetic",
+        "warnings": [
+          "Phone alignment assumed; magnetic distortion and sensor fusion error are not corrected."
+        ]
+      },
+      "fixed_at_auto_mean": {
+        "schema_version": 1,
+        "synthetic": false,
+        "session_id": "f0d6213c-d83a-4e78-9c37-a0f179108a4b",
+        "step_source": "step_detector",
+        "step_count": 127,
+        "step_length_m": 0.6216146123793759,
+        "length_mode": "fixed",
+        "length_diagnostics": {},
+        "step_coefficient": null,
+        "distance_m": 78.94505577218074,
+        "endpoint_east_m": -31.360701459015594,
+        "endpoint_north_m": 22.338503803474712,
+        "max_heading_gap_s": 0.5,
+        "accel_prominence_m_s2": 0.8,
+        "sensor_event_counts": {
+          "accelerometer": 9319,
+          "gyroscope": 9306,
+          "rotation_vector": 7822,
+          "magnetometer": 3918,
+          "pressure": 501,
+          "step_detector": 127,
+          "annotation": 2
+        },
+        "coordinate_frame": "east_north_up_magnetic",
+        "warnings": [
+          "Phone alignment assumed; magnetic distortion and sensor fusion error are not corrected."
+        ]
+      }
+    },
+    "auto_lengths_quantiles_m": {
+      "0": 0.5346348163937045,
+      "0.1": 0.5974278991927923,
+      "0.5": 0.6215399662145642,
+      "0.9": 0.6490591249503096,
+      "1": 0.7036526229859765
+    },
+    "checks": {
+      "check_version": "consistency_v1",
+      "schema_valid": true,
+      "synthetic": false,
+      "session_id": "f0d6213c-d83a-4e78-9c37-a0f179108a4b",
+      "ground_truth_accuracy": "NOT MEASURED",
+      "streams": {
+        "accelerometer": {
+          "count": 9319,
+          "max_gap_s": 0.021290937,
+          "unreliable_accuracy_rows": 0
+        },
+        "annotation": {
+          "count": 2,
+          "max_gap_s": 78.405654136,
+          "unreliable_accuracy_rows": 0
+        },
+        "gyroscope": {
+          "count": 9306,
+          "max_gap_s": 0.037441042,
+          "unreliable_accuracy_rows": 0
+        },
+        "magnetometer": {
+          "count": 3918,
+          "max_gap_s": 0.02,
+          "unreliable_accuracy_rows": 0
+        },
+        "pressure": {
+          "count": 501,
+          "max_gap_s": 0.199996875,
+          "unreliable_accuracy_rows": 0
+        },
+        "rotation_vector": {
+          "count": 7822,
+          "max_gap_s": 0.034823282,
+          "unreliable_accuracy_rows": 0
+        },
+        "step_detector": {
+          "count": 127,
+          "max_gap_s": 1.193545313,
+          "unreliable_accuracy_rows": 0
+        }
+      },
+      "step_agreement": {
+        "detector_events": 127,
+        "accelerometer_peaks": 137,
+        "interpretation": "Agreement is not true step count; neither method is ground truth",
+        "detector_registered": true,
+        "peak_minus_detector_count": 10,
+        "absolute_difference_fraction_of_detector": 0.07874015748031496
+      },
+      "heading_agreement": {
+        "available": true,
+        "continuous_overlap_s": 78.349999955,
+        "max_interpolation_gap_s": 0.1,
+        "rotation_heading_change_deg": -51.2720980413925,
+        "gyro_predicted_heading_change_deg": -39.83995009820941,
+        "net_difference_deg": -11.432147943183125,
+        "one_second_residual_rms_deg": 1.0846468552427515,
+        "interpretation": "Internal cross-signal consistency only; RV fusion uses IMU, so this is not independent angular accuracy"
+      },
+      "parameters": {
+        "accelerometer_peak_prominence_m_s2": 0.8,
+        "heading_interpolation_gap_s": 0.1,
+        "height_baseline_s": 3,
+        "height_tau_s": 1,
+        "height_gap_s": 2
+      },
+      "relative_height": {
+        "algorithm": "baro_delta_v1",
+        "baseline_window_s": 3,
+        "smoothing_tau_s": 1,
+        "max_pressure_gap_s": 2,
+        "requires_floor_height": false,
+        "calibrated": true,
+        "reference_pressure_hpa": 999.71678,
+        "sample_count": 501,
+        "output_points": 482,
+        "final_relative_height_m": 4.134928329532087,
+        "warnings": []
+      }
+    }
+  },
+  "height_closure_m": -0.7851844110663109,
+  "spatial_alignment": "Reverse outbound and translate its endpoint to the exit origin. No fitted rotation, translation, or scaling.",
+  "ground_truth": "Pair identity and user-reported same route. No independent measured positions, height, distance, or step count.",
+  "modes": {
+    "recorded_auto": {
+      "outbound_reversed_endpoint_enu_m": [
+        -42.1037419099187,
+        22.59846997693235
+      ],
+      "return_endpoint_enu_m": [
+        -31.399363220635358,
+        22.56686552106298
+      ],
+      "endpoint_delta_enu_m": [
+        10.704378689283345,
+        -0.03160445586937044
+      ],
+      "horizontal_closure_m": 10.704425344931611,
+      "endpoint_bearing_difference_deg": 7.481049035712488,
+      "normalized_distance_xy_separation_rms_m": 9.656198682686915,
+      "separation_at_progress_m": {
+        "0": 0.0,
+        "25": 10.150333332124555,
+        "50": 11.934397538028819,
+        "75": 8.911456511513038,
+        "100": 10.704425344931611
+      },
+      "first_ten_estimated_steps_from_exit": {
+        "outbound_reversed_displacement_enu_m": [
+          -5.995108967156284,
+          -0.5443708612865912
+        ],
+        "return_displacement_enu_m": [
+          -1.077177657986945,
+          5.427905841942311
+        ],
+        "outbound_reversed_bearing_deg": 264.8116284968379,
+        "return_bearing_deg": 348.7753867174562,
+        "bearing_difference_deg": 83.96375822061827,
+        "horizontal_separation_m": 7.736545571612614,
+        "interpretation": "Same detected-step index is an early-segment diagnostic, not independently matched physical locations."
+      },
+      "three_dimensional_closure_m": 10.733183895033001
+    },
+    "fixed_070": {
+      "outbound_reversed_endpoint_enu_m": [
+        -46.111011829881804,
+        24.589481250214046
+      ],
+      "return_endpoint_enu_m": [
+        -35.315275066142014,
+        25.15538140678225
+      ],
+      "endpoint_delta_enu_m": [
+        10.79573676373979,
+        0.5659001565682047
+      ],
+      "horizontal_closure_m": 10.81055850819775,
+      "endpoint_bearing_difference_deg": 7.393077326049593,
+      "normalized_distance_xy_separation_rms_m": 11.033736700781366,
+      "separation_at_progress_m": {
+        "0": 0.0,
+        "25": 11.915978117226379,
+        "50": 14.295061115037223,
+        "75": 9.580415626681557,
+        "100": 10.81055850819775
+      },
+      "first_ten_estimated_steps_from_exit": {
+        "outbound_reversed_displacement_enu_m": [
+          -6.8696953854962,
+          -0.6276620706019571
+        ],
+        "return_displacement_enu_m": [
+          -1.2616176926433098,
+          6.416953780741911
+        ],
+        "outbound_reversed_bearing_deg": 264.77956243931413,
+        "return_bearing_deg": 348.8771193089829,
+        "bearing_difference_deg": 84.09755686966878,
+        "horizontal_separation_m": 9.004284974504055,
+        "interpretation": "Same detected-step index is an early-segment diagnostic, not independently matched physical locations."
+      },
+      "three_dimensional_closure_m": 10.839035465323855
+    },
+    "fixed_at_auto_mean": {
+      "outbound_reversed_endpoint_enu_m": [
+        -42.36973347807615,
+        22.59438094265716
+      ],
+      "return_endpoint_enu_m": [
+        -31.360701459015594,
+        22.338503803474712
+      ],
+      "endpoint_delta_enu_m": [
+        11.009032019060555,
+        -0.2558771391824486
+      ],
+      "horizontal_closure_m": 11.012005226436134,
+      "endpoint_bearing_difference_deg": 7.393077326049593,
+      "normalized_distance_xy_separation_rms_m": 9.995992915897023,
+      "separation_at_progress_m": {
+        "0": 0.0,
+        "25": 10.517959227965564,
+        "50": 12.388083457319755,
+        "75": 9.116620312654396,
+        "100": 11.012005226436134
+      },
+      "first_ten_estimated_steps_from_exit": {
+        "outbound_reversed_displacement_enu_m": [
+          -6.312313501878521,
+          -0.5767358726330976
+        ],
+        "return_displacement_enu_m": [
+          -1.120342847119191,
+          5.69838891010322
+        ],
+        "outbound_reversed_bearing_deg": 264.7795624393142,
+        "return_bearing_deg": 348.8771193089829,
+        "bearing_difference_deg": 84.09755686966872,
+        "horizontal_separation_m": 8.144553414325031,
+        "interpretation": "Same detected-step index is an early-segment diagnostic, not independently matched physical locations."
+      },
+      "three_dimensional_closure_m": 11.039962575409314
+    }
+  }
+}

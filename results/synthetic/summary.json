@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "synthetic": true,
+  "session_id": "SYNTHETIC-L-20-STEPS",
+  "step_source": "step_detector",
+  "step_count": 20,
+  "step_length_m": 0.7,
+  "distance_m": 14.0,
+  "endpoint_east_m": 7.000000000000001,
+  "endpoint_north_m": 7.000000000000001,
+  "max_heading_gap_s": 0.5,
+  "accel_prominence_m_s2": 0.8,
+  "sensor_event_counts": {
+    "accelerometer": 701,
+    "gyroscope": 701,
+    "rotation_vector": 701,
+    "magnetometer": 351,
+    "pressure": 71,
+    "step_detector": 20,
+    "annotation": 3
+  },
+  "coordinate_frame": "east_north_up_magnetic",
+  "warnings": [
+    "SYNTHETIC software fixture: this is not field data or evidence of navigation accuracy.",
+    "Fixed step length and phone alignment assumed; magnetic distortion and sensor fusion error are not corrected."
+  ],
+  "input": "synthetic_l.zip"
+}

@@ -1,0 +1,256 @@
+{
+  "outbound": {
+    "session_id": "77e0f62b-74e9-4aeb-b472-928c9ecb16f6",
+    "full_window": {
+      "start_s": -14.998040352,
+      "end_s": -0.038040352,
+      "fused_change_deg": -96.29165270641494,
+      "gyro_change_deg": -99.43552552255537,
+      "fused_minus_gyro_change_deg": 3.14387281614043,
+      "magnetic_field_norm_ut": {
+        "p10": 43.24257593523289,
+        "median": 53.23994066111225,
+        "p90": 54.601809645400884
+      },
+      "field_horizontal_norm_ut": {
+        "p10": 22.539220892079744,
+        "median": 23.731389367010472,
+        "p90": 26.527450884484672
+      },
+      "raw_field_bearing_in_fused_frame_deg": {
+        "p10": -7.176530406866939,
+        "median": 0.7369171692121498,
+        "p90": 3.7789238285670304
+      },
+      "screen_tilt_from_flat_deg": {
+        "p10": 6.425135002387529,
+        "median": 8.731241522114072,
+        "p90": 11.887979051037048
+      }
+    },
+    "ten_step_span": {
+      "start_s": -5.306340821,
+      "end_s": -0.095918686,
+      "fused_change_deg": -27.94505414045466,
+      "gyro_change_deg": -34.198008825210316,
+      "fused_minus_gyro_change_deg": 6.25295468475565,
+      "magnetic_field_norm_ut": {
+        "p10": 42.673546786750194,
+        "median": 44.90114942098354,
+        "p90": 47.38028696251832
+      },
+      "field_horizontal_norm_ut": {
+        "p10": 24.4295632986415,
+        "median": 25.9534613766021,
+        "p90": 27.10434178541343
+      },
+      "raw_field_bearing_in_fused_frame_deg": {
+        "p10": -8.229956870933016,
+        "median": -6.344261124923555,
+        "p90": -4.168154065785417
+      },
+      "screen_tilt_from_flat_deg": {
+        "p10": 7.595604418762217,
+        "median": 10.642359883899825,
+        "p90": 12.833864697282998
+      }
+    },
+    "initial_five_seconds": {
+      "start_s": -14.998040352,
+      "end_s": -9.998040352,
+      "fused_change_deg": -7.287363635417819,
+      "gyro_change_deg": -6.913177161408344,
+      "fused_minus_gyro_change_deg": -0.3741864740094627,
+      "magnetic_field_norm_ut": {
+        "p10": 53.34279515466845,
+        "median": 54.01965606059071,
+        "p90": 54.87341080855852
+      },
+      "field_horizontal_norm_ut": {
+        "p10": 22.3796804946778,
+        "median": 23.2560223582304,
+        "p90": 24.104362310899358
+      },
+      "raw_field_bearing_in_fused_frame_deg": {
+        "p10": 1.0262943336838124,
+        "median": 2.894223532271762,
+        "p90": 5.012112474092694
+      },
+      "screen_tilt_from_flat_deg": {
+        "p10": 6.263494029501293,
+        "median": 8.70837174597886,
+        "p90": 10.813427143892635
+      }
+    },
+    "step_free_boundary": {
+      "start_s": -0.095918686,
+      "end_s": -0.038040352,
+      "fused_change_deg": -1.465643967701837,
+      "gyro_change_deg": -1.5648675067114652,
+      "fused_minus_gyro_change_deg": 0.09922353900964254,
+      "magnetic_field_norm_ut": {
+        "p10": 42.971274902921394,
+        "median": 43.050566118225206,
+        "p90": 43.2591787998567
+      },
+      "field_horizontal_norm_ut": {
+        "p10": 25.433723574505002,
+        "median": 26.113971955248104,
+        "p90": 26.44346254342605
+      },
+      "raw_field_bearing_in_fused_frame_deg": {
+        "p10": -7.71718545286298,
+        "median": -6.741368573080202,
+        "p90": -5.960613306495486
+      },
+      "screen_tilt_from_flat_deg": {
+        "p10": 7.040101553667048,
+        "median": 7.059568111654022,
+        "p90": 7.110349666596477
+      }
+    },
+    "fused_step_headings_deg": [
+      110.36,
+      95.97,
+      78.82,
+      81.84,
+      77.49,
+      81.19,
+      78.96,
+      82.24,
+      79.37,
+      82.42
+    ],
+    "fused_heading_accuracy_field_rad_range": [
+      -1.0,
+      -1.0
+    ]
+  },
+  "return": {
+    "session_id": "f0d6213c-d83a-4e78-9c37-a0f179108a4b",
+    "full_window": {
+      "start_s": 0.031864443,
+      "end_s": 14.991864443,
+      "fused_change_deg": 80.90340219725078,
+      "gyro_change_deg": 82.45311620734385,
+      "fused_minus_gyro_change_deg": -1.5497140100930693,
+      "magnetic_field_norm_ut": {
+        "p10": 48.126737030044985,
+        "median": 51.38350757254953,
+        "p90": 55.9121472312397
+      },
+      "field_horizontal_norm_ut": {
+        "p10": 18.106666982440025,
+        "median": 20.713807336335044,
+        "p90": 23.418498091833964
+      },
+      "raw_field_bearing_in_fused_frame_deg": {
+        "p10": -3.6315055523923188,
+        "median": -0.9040298127826382,
+        "p90": 1.6388071216855367
+      },
+      "screen_tilt_from_flat_deg": {
+        "p10": 12.032219557608853,
+        "median": 13.758675615819527,
+        "p90": 17.217007246697182
+      }
+    },
+    "ten_step_span": {
+      "start_s": 7.467250953,
+      "end_s": 12.304756995,
+      "fused_change_deg": 65.01440643724528,
+      "gyro_change_deg": 65.83150928458666,
+      "fused_minus_gyro_change_deg": -0.81710284734136,
+      "magnetic_field_norm_ut": {
+        "p10": 46.131392710132914,
+        "median": 49.41405071730057,
+        "p90": 53.12146358353146
+      },
+      "field_horizontal_norm_ut": {
+        "p10": 20.951550358166102,
+        "median": 22.774444665534375,
+        "p90": 23.665176946239207
+      },
+      "raw_field_bearing_in_fused_frame_deg": {
+        "p10": -4.632197028517045,
+        "median": -2.248270333672493,
+        "p90": -0.5285448524904116
+      },
+      "screen_tilt_from_flat_deg": {
+        "p10": 12.292164946829377,
+        "median": 15.338657791557202,
+        "p90": 18.18573943193635
+      }
+    },
+    "initial_five_seconds": {
+      "start_s": 0.031864443,
+      "end_s": 5.031864443,
+      "fused_change_deg": -9.48898598334705,
+      "gyro_change_deg": -7.894526057260223,
+      "fused_minus_gyro_change_deg": -1.5944599260868273,
+      "magnetic_field_norm_ut": {
+        "p10": 51.138447251231106,
+        "median": 51.87449620282186,
+        "p90": 53.232634410345135
+      },
+      "field_horizontal_norm_ut": {
+        "p10": 17.561968798638674,
+        "median": 18.60109891626362,
+        "p90": 19.639383711193766
+      },
+      "raw_field_bearing_in_fused_frame_deg": {
+        "p10": -1.3306403964558047,
+        "median": 0.5366034057900714,
+        "p90": 2.7127498933069734
+      },
+      "screen_tilt_from_flat_deg": {
+        "p10": 11.72126418942458,
+        "median": 13.061869395232328,
+        "p90": 14.5566393597812
+      }
+    },
+    "step_free_boundary": {
+      "start_s": 0.031864443,
+      "end_s": 7.467250953,
+      "fused_change_deg": 16.51298427580437,
+      "gyro_change_deg": 19.637968831877803,
+      "fused_minus_gyro_change_deg": -3.1249845560734286,
+      "magnetic_field_norm_ut": {
+        "p10": 51.325100191508525,
+        "median": 52.351035704198296,
+        "p90": 56.37191927330232
+      },
+      "field_horizontal_norm_ut": {
+        "p10": 17.743145618856573,
+        "median": 19.042694921927662,
+        "p90": 20.336130807400085
+      },
+      "raw_field_bearing_in_fused_frame_deg": {
+        "p10": -1.6304729283988024,
+        "median": 0.3119088461407299,
+        "p90": 2.35944656817244
+      },
+      "screen_tilt_from_flat_deg": {
+        "p10": 11.856797191477073,
+        "median": 13.277579390277719,
+        "p90": 14.700063776419787
+      }
+    },
+    "fused_step_headings_deg": [
+      295.24,
+      325.15,
+      338.2,
+      354.04,
+      359.79,
+      2.63,
+      2.4,
+      2.4,
+      1.06,
+      0.25
+    ],
+    "fused_heading_accuracy_field_rad_range": [
+      -1.0,
+      -1.0
+    ]
+  }
+}

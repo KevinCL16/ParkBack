@@ -1,0 +1,133 @@
+{
+  "pairs": {
+    "8d9d551c": {
+      "outbound": "fab6dbb0-ca99-4221-a0a0-2400cbd604d4",
+      "returned": "8d9d551c-5746-45d0-8e95-ba4d0018ecd9",
+      "arrival_mark_s": null,
+      "gps_fixes_in_archives": 335,
+      "identical_reference_and_live_inputs": true,
+      "final_imu_endpoint_gap_m": 88.32060321858458,
+      "versions": {
+        "0.6.4": {
+          "ticks": 687,
+          "remaining_m": 142.688300218,
+          "last_cross_track_m": 142.822801763,
+          "recoveries": 0,
+          "first_recovery_s": null,
+          "near_car_ticks": 0,
+          "first_near_car_s": null,
+          "near_car_ticks_before_arrival": null,
+          "paused_ticks": 13,
+          "left_prompt_ticks": 61,
+          "right_prompt_ticks": 56
+        },
+        "0.6.9": {
+          "ticks": 687,
+          "remaining_m": 137.074706052,
+          "last_cross_track_m": 143.106091333,
+          "recoveries": 3,
+          "first_recovery_s": 37.75,
+          "near_car_ticks": 0,
+          "first_near_car_s": null,
+          "near_car_ticks_before_arrival": null,
+          "paused_ticks": 13,
+          "left_prompt_ticks": 61,
+          "right_prompt_ticks": 56
+        }
+      },
+      "trace_sha256": {
+        "0.6.4": "f70db0b4626783e77bfcfafa1d771fe8d08188126dc6a25df47d1f50d0fd02bf",
+        "0.6.9": "06edd7c676a7d9ae6ff48b1e6e8f81949397c6de9ce6d081bf16bb989457ee92"
+      }
+    },
+    "0bcad911": {
+      "outbound": "385f1fd4-91ec-4e8c-9c23-1959bf18a17a",
+      "returned": "0bcad911-32ef-46c2-ab78-63ad314672df",
+      "arrival_mark_s": 89.446341581,
+      "gps_fixes_in_archives": 0,
+      "identical_reference_and_live_inputs": true,
+      "final_imu_endpoint_gap_m": 6.020498419617093,
+      "versions": {
+        "0.6.4": {
+          "ticks": 387,
+          "remaining_m": 34.45827756,
+          "last_cross_track_m": 25.331302655,
+          "recoveries": 0,
+          "first_recovery_s": null,
+          "near_car_ticks": 0,
+          "first_near_car_s": null,
+          "near_car_ticks_before_arrival": 0,
+          "paused_ticks": 13,
+          "left_prompt_ticks": 201,
+          "right_prompt_ticks": 6
+        },
+        "0.6.9": {
+          "ticks": 387,
+          "remaining_m": 2.658398941,
+          "last_cross_track_m": 6.00576453,
+          "recoveries": 8,
+          "first_recovery_s": 74.75,
+          "near_car_ticks": 0,
+          "first_near_car_s": null,
+          "near_car_ticks_before_arrival": 0,
+          "paused_ticks": 13,
+          "left_prompt_ticks": 201,
+          "right_prompt_ticks": 6
+        }
+      },
+      "trace_sha256": {
+        "0.6.4": "d7fccca6af9ffbf6a15e8024e032c93b20456e39698fead13620a265cbdf0d61",
+        "0.6.9": "01cff88fd89e515604ac39352bbb2a5c5107a586a81625216ead4ba1803cff06"
+      }
+    },
+    "f0d6213c": {
+      "outbound": "77e0f62b-74e9-4aeb-b472-928c9ecb16f6",
+      "returned": "f0d6213c-d83a-4e78-9c37-a0f179108a4b",
+      "arrival_mark_s": null,
+      "gps_fixes_in_archives": 0,
+      "identical_reference_and_live_inputs": true,
+      "final_imu_endpoint_gap_m": 6.575752621443448,
+      "versions": {
+        "0.6.4": {
+          "ticks": 314,
+          "remaining_m": 56.841490917,
+          "last_cross_track_m": 27.615364724,
+          "recoveries": 0,
+          "first_recovery_s": null,
+          "near_car_ticks": 0,
+          "first_near_car_s": null,
+          "near_car_ticks_before_arrival": null,
+          "paused_ticks": 13,
+          "left_prompt_ticks": 70,
+          "right_prompt_ticks": 0
+        },
+        "0.6.9": {
+          "ticks": 314,
+          "remaining_m": 3.375412379,
+          "last_cross_track_m": 6.135391096,
+          "recoveries": 11,
+          "first_recovery_s": 27.75,
+          "near_car_ticks": 0,
+          "first_near_car_s": null,
+          "near_car_ticks_before_arrival": null,
+          "paused_ticks": 13,
+          "left_prompt_ticks": 72,
+          "right_prompt_ticks": 21
+        }
+      },
+      "trace_sha256": {
+        "0.6.4": "51af0caca3c3d057a14aaa8ae0ea11ce374bba5b23546839c453e38649937be2",
+        "0.6.9": "1092a075c39a8210c3c8796efa2f28edf0d4da93a3d5b62d99e373b413b5d5ca"
+      }
+    }
+  },
+  "missing_linked_recordings": [
+    {
+      "returned": "67bd8d26-3e79-488f-8c55-624097dce799",
+      "linked": "6fa2af4b-16cd-4ee3-a4b6-0d6656e624d9"
+    }
+  ],
+  "gps_used_by_replay": false,
+  "arrival_marked_pairs": 1,
+  "matched_input_ticks": 1388
+}

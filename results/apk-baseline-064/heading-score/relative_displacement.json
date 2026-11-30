@@ -1,0 +1,326 @@
+{
+  "ce155291": {
+    "preset": "O2",
+    "matched_windows": 8,
+    "original": {
+      "eligible_windows": 8,
+      "matched_windows": [
+        {
+          "start_s": 10.267389058,
+          "end_s": 30.267576863,
+          "gps_chord_m": 30.18064028488282,
+          "imu_chord_m": 25.838501253849003,
+          "vector_error_m": 5.793712565001722,
+          "chord_length_error_m": 4.342139031033817
+        },
+        {
+          "start_s": 30.267576863,
+          "end_s": 50.267924668,
+          "gps_chord_m": 30.9706556832927,
+          "imu_chord_m": 29.58334884073379,
+          "vector_error_m": 1.3974240820196495,
+          "chord_length_error_m": 1.3873068425589103
+        },
+        {
+          "start_s": 50.267924668,
+          "end_s": 70.268055546,
+          "gps_chord_m": 19.552481488812045,
+          "imu_chord_m": 19.31321206321916,
+          "vector_error_m": 1.606026970637156,
+          "chord_length_error_m": 0.23926942559288378
+        },
+        {
+          "start_s": 70.268055546,
+          "end_s": 90.267547778,
+          "gps_chord_m": 25.72226436696993,
+          "imu_chord_m": 25.419894494430928,
+          "vector_error_m": 1.4610489441180439,
+          "chord_length_error_m": 0.3023698725390034
+        },
+        {
+          "start_s": 90.267547778,
+          "end_s": 110.267926677,
+          "gps_chord_m": 29.972300665209055,
+          "imu_chord_m": 28.87925166133062,
+          "vector_error_m": 3.6362661052730023,
+          "chord_length_error_m": 1.0930490038784342
+        },
+        {
+          "start_s": 110.267926677,
+          "end_s": 130.267797242,
+          "gps_chord_m": 28.246494815532298,
+          "imu_chord_m": 28.207653729229072,
+          "vector_error_m": 3.8107439839094375,
+          "chord_length_error_m": 0.03884108630322558
+        },
+        {
+          "start_s": 130.267797242,
+          "end_s": 150.268072286,
+          "gps_chord_m": 26.65705782983533,
+          "imu_chord_m": 25.458878564378473,
+          "vector_error_m": 1.2771164369168337,
+          "chord_length_error_m": 1.198179265456858
+        },
+        {
+          "start_s": 150.268072286,
+          "end_s": 170.267137591,
+          "gps_chord_m": 24.382961221464154,
+          "imu_chord_m": 24.03397200760912,
+          "vector_error_m": 3.5757817044046964,
+          "chord_length_error_m": 0.34898921385503456
+        }
+      ],
+      "vector_rmse_m": 3.209270323777811,
+      "chord_length_mae_m": 1.1187679676522708
+    },
+    "candidate": {
+      "eligible_windows": 8,
+      "matched_windows": [
+        {
+          "start_s": 10.267389058,
+          "end_s": 30.267576863,
+          "gps_chord_m": 30.18064028488282,
+          "imu_chord_m": 25.866075462687938,
+          "vector_error_m": 5.514750936634079,
+          "chord_length_error_m": 4.314564822194882
+        },
+        {
+          "start_s": 30.267576863,
+          "end_s": 50.267924668,
+          "gps_chord_m": 30.9706556832927,
+          "imu_chord_m": 29.58232080552981,
+          "vector_error_m": 1.391786297554251,
+          "chord_length_error_m": 1.3883348777628903
+        },
+        {
+          "start_s": 50.267924668,
+          "end_s": 70.268055546,
+          "gps_chord_m": 19.552481488812045,
+          "imu_chord_m": 19.07988530739098,
+          "vector_error_m": 1.4961219515624173,
+          "chord_length_error_m": 0.4725961814210642
+        },
+        {
+          "start_s": 70.268055546,
+          "end_s": 90.267547778,
+          "gps_chord_m": 25.72226436696993,
+          "imu_chord_m": 25.451445495193283,
+          "vector_error_m": 1.3099079703575298,
+          "chord_length_error_m": 0.27081887177664754
+        },
+        {
+          "start_s": 90.267547778,
+          "end_s": 110.267926677,
+          "gps_chord_m": 29.972300665209055,
+          "imu_chord_m": 28.871737188542042,
+          "vector_error_m": 3.5513380172208273,
+          "chord_length_error_m": 1.1005634766670127
+        },
+        {
+          "start_s": 110.267926677,
+          "end_s": 130.267797242,
+          "gps_chord_m": 28.246494815532298,
+          "imu_chord_m": 28.298466163620276,
+          "vector_error_m": 4.311510998799396,
+          "chord_length_error_m": 0.05197134808797799
+        },
+        {
+          "start_s": 130.267797242,
+          "end_s": 150.268072286,
+          "gps_chord_m": 26.65705782983533,
+          "imu_chord_m": 25.55026521221233,
+          "vector_error_m": 2.0100783084557494,
+          "chord_length_error_m": 1.1067926176230003
+        },
+        {
+          "start_s": 150.268072286,
+          "end_s": 170.267137591,
+          "gps_chord_m": 24.382961221464154,
+          "imu_chord_m": 23.742006823897672,
+          "vector_error_m": 2.899955363520488,
+          "chord_length_error_m": 0.6409543975664818
+        }
+      ],
+      "vector_rmse_m": 3.1613895579669755,
+      "chord_length_mae_m": 1.1683245741374946
+    }
+  },
+  "44e0a48d": {
+    "preset": "O1",
+    "matched_windows": 10,
+    "original": {
+      "eligible_windows": 10,
+      "matched_windows": [
+        {
+          "start_s": 9.272232965,
+          "end_s": 29.272583999,
+          "gps_chord_m": 28.413013697043166,
+          "imu_chord_m": 23.43940794420247,
+          "vector_error_m": 7.309855409700971,
+          "chord_length_error_m": 4.973605752840697
+        },
+        {
+          "start_s": 29.272583999,
+          "end_s": 49.271873575,
+          "gps_chord_m": 27.215309090777218,
+          "imu_chord_m": 26.52638644653952,
+          "vector_error_m": 4.8509980285073615,
+          "chord_length_error_m": 0.6889226442376994
+        },
+        {
+          "start_s": 49.271873575,
+          "end_s": 69.271938828,
+          "gps_chord_m": 28.025973517731,
+          "imu_chord_m": 27.327536979502426,
+          "vector_error_m": 4.742871095704602,
+          "chord_length_error_m": 0.6984365382285738
+        },
+        {
+          "start_s": 69.271938828,
+          "end_s": 89.272395227,
+          "gps_chord_m": 18.854362451880625,
+          "imu_chord_m": 15.936172823588468,
+          "vector_error_m": 5.580471146786568,
+          "chord_length_error_m": 2.9181896282921578
+        },
+        {
+          "start_s": 89.272395227,
+          "end_s": 109.272338084,
+          "gps_chord_m": 19.90689826258232,
+          "imu_chord_m": 16.34202408013045,
+          "vector_error_m": 6.429164089850118,
+          "chord_length_error_m": 3.56487418245187
+        },
+        {
+          "start_s": 109.272338084,
+          "end_s": 129.272180888,
+          "gps_chord_m": 23.52252729791961,
+          "imu_chord_m": 15.867422663272936,
+          "vector_error_m": 7.839394660167498,
+          "chord_length_error_m": 7.655104634646673
+        },
+        {
+          "start_s": 129.272180888,
+          "end_s": 149.272294579,
+          "gps_chord_m": 28.849464237347593,
+          "imu_chord_m": 27.392495051689966,
+          "vector_error_m": 1.4570534434230313,
+          "chord_length_error_m": 1.456969185657627
+        },
+        {
+          "start_s": 149.272294579,
+          "end_s": 169.271663217,
+          "gps_chord_m": 27.913570864603145,
+          "imu_chord_m": 26.769306199531865,
+          "vector_error_m": 1.1852891387495628,
+          "chord_length_error_m": 1.1442646650712796
+        },
+        {
+          "start_s": 169.271663217,
+          "end_s": 189.271935709,
+          "gps_chord_m": 23.448900682293566,
+          "imu_chord_m": 18.524341461064953,
+          "vector_error_m": 5.049141140008788,
+          "chord_length_error_m": 4.924559221228613
+        },
+        {
+          "start_s": 189.271935709,
+          "end_s": 209.272553514,
+          "gps_chord_m": 23.504717746465367,
+          "imu_chord_m": 16.503627398151473,
+          "vector_error_m": 8.842286661773198,
+          "chord_length_error_m": 7.001090348313895
+        }
+      ],
+      "vector_rmse_m": 5.836100467830514,
+      "chord_length_mae_m": 3.502601680096909
+    },
+    "candidate": {
+      "eligible_windows": 10,
+      "matched_windows": [
+        {
+          "start_s": 9.272232965,
+          "end_s": 29.272583999,
+          "gps_chord_m": 28.413013697043166,
+          "imu_chord_m": 23.44046922450535,
+          "vector_error_m": 7.269827503614942,
+          "chord_length_error_m": 4.972544472537816
+        },
+        {
+          "start_s": 29.272583999,
+          "end_s": 49.271873575,
+          "gps_chord_m": 27.215309090777218,
+          "imu_chord_m": 26.529254380907698,
+          "vector_error_m": 4.689795076664581,
+          "chord_length_error_m": 0.68605470986952
+        },
+        {
+          "start_s": 49.271873575,
+          "end_s": 69.271938828,
+          "gps_chord_m": 28.025973517731,
+          "imu_chord_m": 27.3261448139137,
+          "vector_error_m": 4.717155870952856,
+          "chord_length_error_m": 0.6998287038172997
+        },
+        {
+          "start_s": 69.271938828,
+          "end_s": 89.272395227,
+          "gps_chord_m": 18.854362451880625,
+          "imu_chord_m": 15.935071467415769,
+          "vector_error_m": 5.608467786559411,
+          "chord_length_error_m": 2.9192909844648565
+        },
+        {
+          "start_s": 89.272395227,
+          "end_s": 109.272338084,
+          "gps_chord_m": 19.90689826258232,
+          "imu_chord_m": 16.352632640914628,
+          "vector_error_m": 6.1384815431560655,
+          "chord_length_error_m": 3.5542656216676924
+        },
+        {
+          "start_s": 109.272338084,
+          "end_s": 129.272180888,
+          "gps_chord_m": 23.52252729791961,
+          "imu_chord_m": 15.867576849043282,
+          "vector_error_m": 8.010120628507343,
+          "chord_length_error_m": 7.654950448876328
+        },
+        {
+          "start_s": 129.272180888,
+          "end_s": 149.272294579,
+          "gps_chord_m": 28.849464237347593,
+          "imu_chord_m": 27.39526326786645,
+          "vector_error_m": 1.5896547669541514,
+          "chord_length_error_m": 1.4542009694811426
+        },
+        {
+          "start_s": 149.272294579,
+          "end_s": 169.271663217,
+          "gps_chord_m": 27.913570864603145,
+          "imu_chord_m": 26.768371008408078,
+          "vector_error_m": 1.1654443714225737,
+          "chord_length_error_m": 1.1451998561950667
+        },
+        {
+          "start_s": 169.271663217,
+          "end_s": 189.271935709,
+          "gps_chord_m": 23.448900682293566,
+          "imu_chord_m": 18.48861587501376,
+          "vector_error_m": 5.09318472251158,
+          "chord_length_error_m": 4.960284807279805
+        },
+        {
+          "start_s": 189.271935709,
+          "end_s": 209.272553514,
+          "gps_chord_m": 23.504717746465367,
+          "imu_chord_m": 16.53745620844593,
+          "vector_error_m": 8.875820616119096,
+          "chord_length_error_m": 6.967261538019436
+        }
+      ],
+      "vector_rmse_m": 5.822370766656831,
+      "chord_length_mae_m": 3.5013882112208963
+    }
+  }
+}

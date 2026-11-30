@@ -1,0 +1,83 @@
+{
+  "check_version": "consistency_v1",
+  "schema_valid": true,
+  "synthetic": false,
+  "session_id": "d75055ef-cf95-47b5-b058-d2458b948921",
+  "ground_truth_accuracy": "NOT MEASURED",
+  "streams": {
+    "accelerometer": {
+      "count": 7991,
+      "max_gap_s": 0.008375052,
+      "unreliable_accuracy_rows": 0
+    },
+    "annotation": {
+      "count": 2,
+      "max_gap_s": 66.938963672,
+      "unreliable_accuracy_rows": 0
+    },
+    "gyroscope": {
+      "count": 7990,
+      "max_gap_s": 0.008375052,
+      "unreliable_accuracy_rows": 0
+    },
+    "magnetometer": {
+      "count": 3344,
+      "max_gap_s": 0.020000081,
+      "unreliable_accuracy_rows": 0
+    },
+    "pressure": {
+      "count": 430,
+      "max_gap_s": 0.160008073,
+      "unreliable_accuracy_rows": 0
+    },
+    "rotation_vector": {
+      "count": 6688,
+      "max_gap_s": 0.010000081,
+      "unreliable_accuracy_rows": 0
+    },
+    "step_detector": {
+      "count": 107,
+      "max_gap_s": 0.607092604,
+      "unreliable_accuracy_rows": 0
+    }
+  },
+  "step_agreement": {
+    "detector_events": 107,
+    "accelerometer_peaks": 115,
+    "interpretation": "Agreement is not true step count; neither method is ground truth",
+    "detector_registered": true,
+    "peak_minus_detector_count": 8,
+    "absolute_difference_fraction_of_detector": 0.07476635514018691
+  },
+  "heading_agreement": {
+    "available": true,
+    "continuous_overlap_s": 66.870000081,
+    "max_interpolation_gap_s": 0.1,
+    "rotation_heading_change_deg": -102.64558841149967,
+    "gyro_predicted_heading_change_deg": -88.9120207854581,
+    "net_difference_deg": -13.733567626041609,
+    "one_second_residual_rms_deg": 0.9651660060368087,
+    "interpretation": "Internal cross-signal consistency only; RV fusion uses IMU, so this is not independent angular accuracy"
+  },
+  "parameters": {
+    "accelerometer_peak_prominence_m_s2": 0.8,
+    "heading_interpolation_gap_s": 0.1,
+    "height_baseline_s": 3,
+    "height_tau_s": 1,
+    "height_gap_s": 2
+  },
+  "input_sha256": "92c0d768a9306c7c1a783cd61d7a1b3843c6895a045ad490bd9639ceb2af5d30",
+  "relative_height": {
+    "algorithm": "baro_delta_v1",
+    "baseline_window_s": 3,
+    "smoothing_tau_s": 1,
+    "max_pressure_gap_s": 2,
+    "requires_floor_height": false,
+    "calibrated": true,
+    "reference_pressure_hpa": 1003.19192,
+    "sample_count": 430,
+    "output_points": 411,
+    "final_relative_height_m": -0.4752241341288368,
+    "warnings": []
+  }
+}

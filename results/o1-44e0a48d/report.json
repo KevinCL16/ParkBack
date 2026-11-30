@@ -1,0 +1,116 @@
+{
+  "recording_version": "0.6.5",
+  "session_id": "44e0a48d-30bd-4a4c-a219-a86df6709151",
+  "preset": "O1",
+  "input_sha256": "558d3b714950e85a98909621f89e57f2b6d6e213b667d53c0cb701f7ec16f622",
+  "duration_s": 218.854343042,
+  "recorded_step_length_m": 0.707,
+  "hardware_steps": 302,
+  "hardware_first_step_s": 14.605019595,
+  "gps_total": 218,
+  "gps_accepted": 218,
+  "gps_first_accepted_s": 0.7370525,
+  "median_reported_gps_accuracy_m": 3.7900925,
+  "calibration_distance_m": 173.324,
+  "calibration_steps": 234,
+  "kotlin_step_length_m": 0.7407,
+  "display_step_length_m": 0.741,
+  "annotations": [
+    {
+      "time_s": 0.0,
+      "label": "session_start"
+    },
+    {
+      "time_s": 9.081082028,
+      "label": "walking"
+    },
+    {
+      "time_s": 82.101728198,
+      "label": "waypoint"
+    },
+    {
+      "time_s": 86.388991374,
+      "label": "waypoint"
+    },
+    {
+      "time_s": 105.480026991,
+      "label": "waypoint"
+    },
+    {
+      "time_s": 112.729231363,
+      "label": "waypoint"
+    },
+    {
+      "time_s": 184.305606805,
+      "label": "waypoint"
+    },
+    {
+      "time_s": 187.692392897,
+      "label": "waypoint"
+    },
+    {
+      "time_s": 210.84673643,
+      "label": "stationary"
+    },
+    {
+      "time_s": 218.854343042,
+      "label": "session_stop"
+    }
+  ],
+  "spans": [
+    {
+      "start_s": 16.27,
+      "end_s": 37.27,
+      "gps_m": 29.136,
+      "n_steps": 39,
+      "step_length_m": 0.7471,
+      "gps_bearing_deg": 182.00693590844196,
+      "imu_minus_gps_clockwise_deg": -9.069267739608726
+    },
+    {
+      "start_s": 37.27,
+      "end_s": 58.27,
+      "gps_m": 29.043,
+      "n_steps": 40,
+      "step_length_m": 0.7261,
+      "gps_bearing_deg": 183.24765929627563,
+      "imu_minus_gps_clockwise_deg": -10.373784889381284
+    },
+    {
+      "start_s": 58.27,
+      "end_s": 78.27,
+      "gps_m": 27.958,
+      "n_steps": 38,
+      "step_length_m": 0.7357,
+      "gps_bearing_deg": 182.57968332574842,
+      "imu_minus_gps_clockwise_deg": -9.468724128050237
+    },
+    {
+      "start_s": 118.27,
+      "end_s": 138.27,
+      "gps_m": 30.35,
+      "n_steps": 39,
+      "step_length_m": 0.7782,
+      "gps_bearing_deg": 0.5377477457289217,
+      "imu_minus_gps_clockwise_deg": -2.538513065828093
+    },
+    {
+      "start_s": 138.27,
+      "end_s": 159.27,
+      "gps_m": 29.6,
+      "n_steps": 40,
+      "step_length_m": 0.74,
+      "gps_bearing_deg": 357.2530948809773,
+      "imu_minus_gps_clockwise_deg": -0.7907843019592147
+    },
+    {
+      "start_s": 159.27,
+      "end_s": 179.27,
+      "gps_m": 27.237,
+      "n_steps": 38,
+      "step_length_m": 0.7168,
+      "gps_bearing_deg": 3.109820144458979,
+      "imu_minus_gps_clockwise_deg": 2.243535658979565
+    }
+  ]
+}

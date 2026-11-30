@@ -1,0 +1,8 @@
+{
+  "matched_python": true,
+  "points": 314,
+  "timestamps_match": true,
+  "max_point_error_m": 1.1542213462896364e-12,
+  "closure_m": 3.410197874396255,
+  "packaged_model_sha256": "b90a17475e822d9a7540672e030f20e76e91b0f17209011e223951a174303251"
+}

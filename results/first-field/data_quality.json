@@ -1,0 +1,119 @@
+{
+  "input": "results\\parkback-d75055ef-cf95-47b5-b058-d2458b948921.zip",
+  "sha256": "92c0d768a9306c7c1a783cd61d7a1b3843c6895a045ad490bd9639ceb2af5d30",
+  "session_id": "d75055ef-cf95-47b5-b058-d2458b948921",
+  "synthetic": false,
+  "app_version": "0.2.0",
+  "device_as_reported": {
+    "manufacturer": "samsung",
+    "model": "SM-S936U",
+    "android_release": "17",
+    "sdk_int": 37
+  },
+  "duration_s": 66.938963672,
+  "row_count": 26552,
+  "ground_truth": "not provided",
+  "streams": {
+    "annotation": {
+      "count": 2,
+      "first_elapsed_s": 0.0,
+      "last_elapsed_s": 66.938963672,
+      "accuracy_counts": {
+        "-1": 2
+      },
+      "median_interval_s": 66.938963672,
+      "max_gap_s": 66.938963672
+    },
+    "accelerometer": {
+      "count": 7991,
+      "first_elapsed_s": 0.009555999,
+      "last_elapsed_s": 66.910213424,
+      "accuracy_counts": {
+        "3": 7991
+      },
+      "median_interval_s": 0.008373073,
+      "max_gap_s": 0.008375052,
+      "median_hz": 119.43046477679103
+    },
+    "gyroscope": {
+      "count": 7990,
+      "first_elapsed_s": 0.017185114,
+      "last_elapsed_s": 66.909469414,
+      "accuracy_counts": {
+        "3": 7990
+      },
+      "median_interval_s": 0.008373073,
+      "max_gap_s": 0.008375052,
+      "median_hz": 119.43046477679103
+    },
+    "magnetometer": {
+      "count": 3344,
+      "first_elapsed_s": 0.035581468,
+      "last_elapsed_s": 66.895581549,
+      "accuracy_counts": {
+        "3": 3344
+      },
+      "median_interval_s": 0.02,
+      "max_gap_s": 0.020000081,
+      "median_hz": 50.0
+    },
+    "rotation_vector": {
+      "count": 6688,
+      "first_elapsed_s": 0.037634958,
+      "last_elapsed_s": 66.907635039,
+      "accuracy_counts": {
+        "3": 6688
+      },
+      "median_interval_s": 0.01,
+      "max_gap_s": 0.010000081,
+      "median_hz": 100.0
+    },
+    "pressure": {
+      "count": 430,
+      "first_elapsed_s": 0.168694749,
+      "last_elapsed_s": 66.728691653,
+      "accuracy_counts": {
+        "3": 430
+      },
+      "median_interval_s": 0.159999844,
+      "max_gap_s": 0.160008073,
+      "median_hz": 6.250006093755942
+    },
+    "step_detector": {
+      "count": 107,
+      "first_elapsed_s": 6.97788277,
+      "last_elapsed_s": 66.216686497,
+      "accuracy_counts": {
+        "3": 107
+      },
+      "median_interval_s": 0.56398875,
+      "max_gap_s": 0.607092604
+    }
+  },
+  "annotations": [
+    {
+      "elapsed_s": 0.0,
+      "label": "session_start"
+    },
+    {
+      "elapsed_s": 66.938963672,
+      "label": "session_stop"
+    }
+  ],
+  "pose": {
+    "min_top_edge_horizontal_projection": 0.9519113052534257,
+    "samples_below_baseline_pose_threshold": 0
+  },
+  "heading": {
+    "first_deg": 19.955450988404266,
+    "last_deg": 277.3098625769046,
+    "largest_adjacent_change_deg": 0.9629224721095456,
+    "reported_error_median_deg": null
+  },
+  "user_observation": {
+    "setting": "residential road; garage not confirmed",
+    "route": "curved walk",
+    "qualitative_feedback": "user reports reconstructed phone path looks roughly correct",
+    "independent_measured_ground_truth": false
+  }
+}
